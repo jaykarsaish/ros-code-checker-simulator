@@ -1,0 +1,5 @@
+<package>
+  <name>good_package</name>
+  <version>0.0.1</version>
+  <description>Valid ROS test package</description>
+</package>

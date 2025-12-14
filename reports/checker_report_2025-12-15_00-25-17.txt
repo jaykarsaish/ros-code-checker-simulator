@@ -1,0 +1,9 @@
+ROS CODE CHECKER REPORT
+==============================
+
+structure:
+{'package.xml_found': True, 'build_file_found': False}
+
+files:
+[{'file_name': 'node.py', 'syntax_errors': '', 'ros_elements': ['rospy.init_node']}]
+

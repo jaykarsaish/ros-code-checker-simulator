@@ -1,0 +1,9 @@
+ROS CODE CHECKER REPORT
+==============================
+
+structure:
+{'package.xml_found': False, 'build_file_found': False}
+
+files:
+[]
+

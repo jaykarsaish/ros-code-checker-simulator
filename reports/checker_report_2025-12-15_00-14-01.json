@@ -1,0 +1,20 @@
+{
+    "structure": {
+        "package.xml_found": false,
+        "build_file_found": false
+    },
+    "files": [
+        {
+            "file_name": "node.py",
+            "syntax_errors": "",
+            "ros_elements": []
+        },
+        {
+            "file_name": "node.py",
+            "syntax_errors": "",
+            "ros_elements": [
+                "rospy.init_node"
+            ]
+        }
+    ]
+}
